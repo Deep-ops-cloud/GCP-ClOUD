@@ -15,3 +15,11 @@ By Default VPc's Firewall Rules allow-custom,allow-icmp,allow-ssh are not enable
 Create each VM's in each subnet which doesnt have ssh or icmp access.
 configure the firewall rules to allow ssh and icmp protocol,after creating the firewall rules we cban ping both the vm's.
 <img width="886" height="33" alt="Screenshot 2026-03-10 at 7 33 48 PM" src="https://github.com/user-attachments/assets/d75d8dc2-c885-4501-b062-a4078ebb9c1b" />
+
+
+VPC-PEERING:
+Create an another vpc VPC-B and do VPC Peering with the VPC-A, we need to create VPC-peering for both the VPC's.
+
+<img width="1271" height="216" alt="Screenshot 2026-03-10 at 8 10 23 PM" src="https://github.com/user-attachments/assets/32f6ba3b-11ef-465b-9c1a-020a19debbd4" />
+
+<img width="1343" height="835" alt="Screenshot 2026-03-10 at 8 11 39 PM" src="https://github.com/user-attachments/assets/f4393c7a-16fb-48c9-9085-2f30066c18be" />
